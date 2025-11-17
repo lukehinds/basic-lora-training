@@ -1,0 +1,73 @@
+[
+  {
+    "name": "get_weather",
+    "description": "Get current weather conditions for a location",
+    "parameters": [
+      {
+        "name": "location",
+        "type": "str",
+        "description": "City name or location (e.g., 'Paris', 'New York')",
+        "required": true
+      },
+      {
+        "name": "time",
+        "type": "str",
+        "description": "Time period for weather data",
+        "required": false,
+        "default": "now"
+      }
+    ],
+    "returns": "Weather data including temperature, conditions, and precipitation chance",
+    "category": "information"
+  },
+  {
+    "name": "calculate",
+    "description": "Evaluate mathematical expressions",
+    "parameters": [
+      {
+        "name": "expression",
+        "type": "str",
+        "description": "Mathematical expression to evaluate (e.g., '2 + 2', 'sin(pi/2)')",
+        "required": true
+      }
+    ],
+    "returns": "Numerical result of the calculation",
+    "category": "computation"
+  },
+  {
+    "name": "search_web",
+    "description": "Search the web for information",
+    "parameters": [
+      {
+        "name": "query",
+        "type": "str",
+        "description": "Search query terms",
+        "required": true
+      },
+      {
+        "name": "limit",
+        "type": "int",
+        "description": "Maximum number of results to return",
+        "required": false,
+        "default": "5"
+      }
+    ],
+    "returns": "List of web search results with titles and snippets",
+    "category": "information"
+  },
+  {
+    "name": "get_time",
+    "description": "Get current time for a timezone",
+    "parameters": [
+      {
+        "name": "timezone",
+        "type": "str",
+        "description": "Timezone name (e.g., 'UTC', 'America/New_York')",
+        "required": false,
+        "default": "UTC"
+      }
+    ],
+    "returns": "Current time and date in the specified timezone",
+    "category": "information"
+  }
+]
